@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/go-snich-logo.png" width="190px">
   <h1>
 GO MCP Snitch
   </h1>
